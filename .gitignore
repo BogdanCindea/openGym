@@ -1,0 +1,5 @@
+
+# Datele instanței (utilizatori, passkey-uri, secretul de sesiune). NU se comit.
+data/
+media/
+.env
